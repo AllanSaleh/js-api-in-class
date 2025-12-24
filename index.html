@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokeDex</title>
+    <script src="scripts.js" defer></script>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        nav{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: brown;
+            height: 5vh;
+            padding: 2vw;
+            color: white;
+            background: linear-gradient(0deg, rgba(155, 42, 42, 1) 0%, rgba(237, 83, 83, 1) 100%);
+        }
+
+        a{
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover{
+            color: rgb(240, 210, 210);
+        }
+
+        main{
+            border: 1px solid black;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #searchBar{
+            padding: 5px;
+            border-radius: 3px;
+            border: 2px solid grey;
+        }
+        #searchButton{
+            background-color: rgb(252, 97, 97);
+            height: 30px;
+            padding: 5px;
+            border-radius: 3px;
+            color:white;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>PokeDex</h2>
+            <a href="myTeam.html">My Team</a>
+        </nav>
+    </header>
+    <main>
+        <form>
+            <input type="text" id="searchBar" placeholder="Pokemon Name"/>
+            <button type="submit" id="searchButton">Search</button>
+        </form>
+        <div class="card-container">
+            
+        </div>
+    </main>
+</body>
+</html>
