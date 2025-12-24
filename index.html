@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PokeDex</title>
+    <title>PokéDex</title>
     <script src="scripts.js" defer></script>
     <style>
         *{
@@ -32,12 +32,13 @@
         }
 
         main{
-            border: 1px solid black;
-            height: 60vh;
+            height: 80vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
+            gap: 50px;
             align-items: center;
+
         }
         #searchBar{
             padding: 5px;
@@ -51,13 +52,50 @@
             border-radius: 3px;
             color:white;
         }
+        .my-card{
+            border: 10px solid rgb(231, 228, 193);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .my-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        } 
 
+        .info{
+            background-color: rgb(252, 97, 97);
+            color: white;
+            width: 95%;
+            padding: 5px;
+        }
+        .pokePic{
+            width: 200px;
+            margin: 10px;
+        }
+        .catchBtn {
+            margin: 10px;
+            padding: 8px 16px;
+            background-color: rgb(240, 238, 123);
+            color: #333;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 1s;
+        }
+        .catchBtn:hover{
+            background-color: rgb(255, 208, 88);
+        }
     </style>
 </head>
 <body>
     <header>
         <nav>
-            <h2>PokeDex</h2>
+            <h2>PokéDex</h2>
             <a href="myTeam.html">My Team</a>
         </nav>
     </header>
@@ -66,9 +104,17 @@
             <input type="text" id="searchBar" placeholder="Pokemon Name"/>
             <button type="submit" id="searchButton">Search</button>
         </form>
-        <div class="card-container">
-            
+        <div class="cardContainer">
+            <!-- <div class="my-card">
+             <img class='pokePic' src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/dream-world/4.svg">
+        <div class="info">
+            <h3>Charmander</h3>
+            <p>Fire</p>
+            <h3>Stats:</h3>
+            <p>HP: 80 - ATK: 85</p>
         </div>
+    </div>-->
+        </div> 
     </main>
 </body>
 </html>
